@@ -1,6 +1,5 @@
-// This file is required by karma.conf.js and loads recursively all the .spec and framework files
-
-import 'zone.js/testing';
+// Jasmine 7 protects its runner methods from the patches in zone.js/testing.
+// These tests use Angular's default zoneless TestBed.
 import { getTestBed } from '@angular/core/testing';
 import {
   BrowserDynamicTestingModule,
